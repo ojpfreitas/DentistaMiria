@@ -1,4 +1,4 @@
-:root{--c:#2563eb;--c2:#1d4ed8;--soft:#e6efff;--alt:#f4f7fd;--ink:#0f1b33;--muted:#55627a;--line:#e0e8f5;--head:"Plus Jakarta Sans",system-ui,sans-serif;--body:"Plus Jakarta Sans",system-ui,sans-serif;--hw:800}
+:root{--c:#0f8b8d;--c2:#0b6e70;--soft:#e2f4f3;--alt:#f3faf9;--ink:#10282b;--muted:#4f6669;--line:#dcebea;--head:"Plus Jakarta Sans",system-ui,sans-serif;--body:"Plus Jakarta Sans",system-ui,sans-serif;--hw:800}
 :root{--r:20px}
 *{box-sizing:border-box;margin:0}
 html{scroll-behavior:smooth;scroll-padding-top:84px}
@@ -8,7 +8,7 @@ a{color:inherit}
 :focus-visible{outline:3px solid var(--c);outline-offset:3px}
 .wrap{width:min(100% - 40px,1120px);margin:0 auto}
 h1,h2,h3{font-family:var(--head);font-weight:var(--hw);line-height:1.1;letter-spacing:-.01em}
-.demo-bar{display:flex;flex-wrap:wrap;gap:4px 14px;justify-content:center;padding:8px 16px;background:#111827;color:#fff;font-size:.85rem;text-align:center}
+.demo-bar-off{display:flex;flex-wrap:wrap;gap:4px 14px;justify-content:center;padding:8px 16px;background:#111827;color:#fff;font-size:.85rem;text-align:center}
 .demo-bar a{font-weight:700;text-underline-offset:3px}
 .top{position:sticky;top:0;z-index:30;background:rgba(255,255,255,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
 .bar{display:flex;align-items:center;gap:24px;min-height:68px}
@@ -98,7 +98,7 @@ h1{margin-bottom:18px;font-size:clamp(2.3rem,5vw,3.7rem)}
 .appt .btn{width:100%}
 .appt small{display:block;margin-top:12px;color:var(--muted);text-align:center}
 .vis{position:relative;display:grid;place-items:center;min-height:400px}
-.blob{display:grid;place-items:center;width:min(340px,80vw);aspect-ratio:1;border-radius:46% 54% 50% 50%/55% 45% 55% 45%;background:linear-gradient(135deg,var(--c),#38bdf8);color:#fff;box-shadow:0 30px 70px rgba(37,99,235,.3)}
+.blob{display:grid;place-items:center;width:min(340px,80vw);aspect-ratio:1;border-radius:46% 54% 50% 50%/55% 45% 55% 45%;background:linear-gradient(135deg,var(--c),#5fd0c5);color:#fff;box-shadow:0 30px 70px rgba(15,139,141,.3)}
 .blob svg{width:46%;height:46%}
 .chip{position:absolute;display:flex;align-items:center;gap:8px;padding:10px 16px;border-radius:99px;background:#fff;box-shadow:0 10px 30px rgba(15,27,51,.14);font-size:.9rem;font-weight:700}
 .chip svg{width:18px;height:18px;color:var(--c)}
@@ -119,3 +119,7 @@ h1{margin-bottom:18px;font-size:clamp(2.3rem,5vw,3.7rem)}
 .t-bia .card,.t-bia .quote{border-color:var(--line);background:#fff}
 .t-den h1{letter-spacing:-.035em}
 @media(max-width:900px){.vis{min-height:320px}.stats .wrap{grid-template-columns:1fr 1fr}.phone{transform:none}}
+
+.hours{display:grid;gap:4px}
+.mapframe{width:100%;height:100%;min-height:300px;border:0;border-radius:var(--r)}
+.map.live{padding:0;background:none;overflow:hidden}
